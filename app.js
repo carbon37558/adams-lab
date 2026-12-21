@@ -90,6 +90,16 @@ const projects = [
     preview: "reactivity-rogue",
     size: "project--reactivity-rogue",
   },
+  {
+    id: "colorimetry-escape-room",
+    name: "Colorimetry Escape Room",
+    description: "Learn colorimetry through a first-person escape room, then put all your skills to the test in the lab.",
+    descriptionZh: "把比色法变成一场第一人称密室逃脱：闯过四个技能关卡，最后完成一次完整的比色实验。",
+    action: "Enter the escape room",
+    url: "https://colorimetry-escape-room.pages.dev/",
+    preview: "colorimetry-escape-room",
+    size: "project--colorimetry-escape-room",
+  },
 ];
 
 const featuredToolId = "hess-flipper";
@@ -209,6 +219,7 @@ const previews = {
       <div class="master-preview__modules"><i>Public<br />Speaking</i><i>Presentation</i><i>Business<br />English</i><i>Debate</i></div>
     </div>`,
   "reactivity-rogue": () => '<img src="/public/tools/reactivity-rogue.jpg" alt="" />',
+  "colorimetry-escape-room": () => '<img src="/public/tools/colorimetry-escape-room.png" alt="" />',
 };
 
 function renderProject(project) {
